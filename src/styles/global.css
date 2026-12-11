@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;700&display=swap');
+
+* {
+    border: 0;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-background-primary: #FAF7F2;
+    --color-background-secondary: #EFEAE1;
+    --color-surface-card: #FFFFFF;
+
+    --color-brand-primary: #B85032;
+    --color-brand-secondary: #4A5D4E;
+
+    --color-text-primary: #262522;
+    --color-text-secondary: #5C5852;
+    --color-text-light: #F4F1EA;
+
+    --font-title: "Playfair Display", serif;
+    --font-body: "Plus Jakarta Sans", sans-serif;
+
+    --font-size-h1: 46px;
+    --font-size-h2: 42px;
+    --font-size-h3: 20px;
+    --font-size-h4: 18px;
+    --font-size-body: 15px;
+    --font-size-button: 14px;
+    --font-size-caption: 12px;
+
+    --line-height-h1: 56px;
+    --line-height-h2: 40px;
+    --line-height-h3: 30px;
+    --line-height-h4: 24px;
+    --line-height-body: 24px;
+    --line-height-button: 20px;
+    --line-height-caption: 16px;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--color-background-primary);
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: 400;
+    line-height: var(--line-height-body);
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+h1,
+.h1 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h1);
+    font-weight: 700;
+    line-height: var(--line-height-h1);
+}
+
+h2,
+.h2 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 700;
+    line-height: var(--line-height-h2);
+}
+
+h3,
+.h3 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h3);
+    font-weight: 500;
+    line-height: var(--line-height-h3);
+}
+
+h4,
+.h4 {
+    font-family: var(--font-title);
+    font-size: var(--font-size-h4);
+    font-weight: 600;
+    line-height: var(--line-height-h4);
+}
+
+button,
+.btn,
+.nav-link {
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+    font-weight: 700;
+    line-height: var(--line-height-button);
+}
+
+.caption {
+    font-family: var(--font-body);
+    font-size: var(--font-size-caption);
+    font-weight: 700;
+    line-height: var(--line-height-caption);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}

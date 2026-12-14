@@ -280,7 +280,6 @@
 .info-box h4 {
     color: var(--color-text-primary);
     font-family: var(--font-body);
-    /* <-- Muda a fonte para Plus Jakarta Sans */
     font-size: 14px;
     font-weight: 600;
 }

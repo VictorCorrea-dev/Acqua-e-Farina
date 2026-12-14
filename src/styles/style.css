@@ -1,3 +1,11 @@
+@import url(./global.css);
+
+.container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
 .text-center {
     text-align: center;
 }
@@ -6,20 +14,27 @@
     color: var(--color-brand-primary);
 }
 
+.caption {
+    display: inline-block;
+    font-family: var(--font-body);
+    font-size: var(--font-size-caption);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
 .btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 14px 28px;
+    display: inline-block;
+    padding: 14px 32px;
     border-radius: 6px;
-    transition: opacity 0.2s ease, transform 0.2s ease;
-    cursor: pointer;
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+    font-weight: 700;
+    transition: opacity 0.2s;
 }
 
 .btn:hover {
     opacity: 0.9;
-    transform: translateY(-1px);
 }
 
 .btn-primary {
@@ -30,32 +45,29 @@
 .header {
     background-color: var(--color-background-primary);
     padding: 20px 0;
-    border-bottom: 1px solid rgba(38, 37, 34, 0.08);
-    position: sticky;
-    top: 0;
-    z-index: 100;
 }
 
 .header-content {
     display: flex;
-    align-items: center;
     justify-content: space-between;
+    align-items: center;
 }
 
-.logo img {
-    height: 44px;
+.header-content img {
+    height: 75px;
     width: auto;
 }
 
 .nav-list {
     display: flex;
-    align-items: center;
-    gap: 36px;
+    gap: 32px;
 }
 
 .nav-link {
     color: var(--color-text-primary);
-    transition: color 0.2s ease;
+    font-family: var(--font-body);
+    font-size: var(--font-size-button);
+    font-weight: 700;
 }
 
 .nav-link:hover {
@@ -63,14 +75,22 @@
 }
 
 .hero {
-    padding: 80px 0;
+    background-color: var(--color-background-primary);
+    padding: 64px 0 96px;
 }
 
 .hero-grid {
     display: grid;
-    grid-template-columns: 1.1fr 0.9fr;
+    grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 64px;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
 }
 
 .badge-green {
@@ -78,22 +98,26 @@
     color: var(--color-text-light);
     padding: 6px 14px;
     border-radius: 999px;
-    margin-bottom: 20px;
 }
 
 .hero-text h1 {
-    margin-bottom: 20px;
+    color: var(--color-text-primary);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h1);
+    font-weight: 700;
+    line-height: 56px;
 }
 
 .hero-text p {
     color: var(--color-text-secondary);
-    margin-bottom: 32px;
-    max-width: 520px;
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    line-height: 24px;
 }
 
 .hero-image img {
     width: 100%;
-    height: 460px;
+    height: 440px;
     object-fit: cover;
     border-radius: 16px;
 }
@@ -104,6 +128,10 @@
 }
 
 .destaques h2 {
+    color: var(--color-text-primary);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 700;
     margin-bottom: 48px;
 }
 
@@ -117,7 +145,6 @@
     background-color: var(--color-surface-card);
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 4px 20px rgba(38, 37, 34, 0.04);
     display: flex;
     flex-direction: column;
 }
@@ -133,31 +160,37 @@
     display: flex;
     flex-direction: column;
     gap: 12px;
-    flex: 1;
 }
 
 .card-header {
     display: flex;
-    align-items: baseline;
     justify-content: space-between;
-    gap: 12px;
+    align-items: baseline;
+}
+
+.card-header h3 {
+    color: var(--color-text-primary);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h3);
+    font-weight: 600;
 }
 
 .price {
-    font-family: var(--font-body);
-    font-weight: 700;
-    font-size: 16px;
     color: var(--color-brand-primary);
-    white-space: nowrap;
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    font-weight: 700;
 }
 
 .card-body p {
     color: var(--color-text-secondary);
-    font-size: 14px;
-    line-height: 22px;
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    line-height: 24px;
 }
 
 .filosofia {
+    background-color: var(--color-background-primary);
     padding: 88px 0;
 }
 
@@ -170,21 +203,29 @@
 
 .filosofia-image img {
     width: 100%;
-    height: 400px;
+    height: 380px;
     object-fit: cover;
     border-radius: 16px;
 }
 
-.filosofia-text .caption {
-    margin-bottom: 12px;
+.filosofia-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
 }
 
 .filosofia-text h2 {
-    margin-bottom: 20px;
+    color: var(--color-text-primary);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 700;
 }
 
 .filosofia-text p {
     color: var(--color-text-secondary);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    line-height: 24px;
 }
 
 .reserva {
@@ -193,21 +234,28 @@
 }
 
 .pill-outline {
-    border: 1px solid var(--color-brand-primary);
     color: var(--color-brand-primary);
-    padding: 6px 16px;
+    border: 1px solid var(--color-brand-primary);
+    padding: 6px 18px;
     border-radius: 999px;
     margin-bottom: 16px;
 }
 
 .reserva h2 {
+    color: var(--color-text-primary);
+    font-family: var(--font-title);
+    font-size: var(--font-size-h2);
+    font-weight: 700;
     margin-bottom: 16px;
 }
 
 .reserva-subtitle {
     color: var(--color-text-secondary);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    line-height: 24px;
     max-width: 540px;
-    margin: 0 auto 32px;
+    margin: 0 auto 28px;
 }
 
 .info-cards {
@@ -218,39 +266,47 @@
 }
 
 .info-box {
-    background-color: var(--color-surface-card);
-    padding: 28px 24px;
+    background-color: #F7F3EC;
+    border: 1px solid #E5DFD5;
     border-radius: 12px;
+    padding: 24px 20px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    justify-content: center;
     gap: 8px;
 }
 
 .info-box h4 {
     color: var(--color-text-primary);
+    font-family: var(--font-body);
+    /* <-- Muda a fonte para Plus Jakarta Sans */
+    font-size: 14px;
+    font-weight: 600;
 }
 
 .info-box p {
-    color: var(--color-text-secondary);
-    font-size: 14px;
+    color: var(--color-text-primary);
+    font-family: var(--font-body);
+    font-size: 13px;
 }
 
 .map-link {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--color-text-secondary);
-    margin-top: 4px;
+    color: #8C867E;
+    font-family: var(--font-body);
+    font-size: 12px;
 }
 
 .map-link:hover {
     color: var(--color-brand-primary);
 }
 
+
 .footer {
     background-color: var(--color-brand-secondary);
     color: var(--color-text-light);
     padding: 64px 0;
+    font-family: var(--font-body);
 }
 
 .footer-grid {
@@ -259,45 +315,47 @@
     gap: 48px;
 }
 
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
 .footer-brand img {
-    height: 44px;
+    height: 75px;
     width: auto;
-    margin-bottom: 16px;
 }
 
 .footer-brand p {
-    font-size: 14px;
-    line-height: 22px;
-    color: rgba(244, 241, 234, 0.85);
-    max-width: 280px;
+    font-size: var(--font-size-body);
+    line-height: 24px;
 }
 
 .footer h4 {
-    font-family: var(--font-body);
-    font-size: 13px;
+    font-size: var(--font-size-caption);
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 1.2px;
+    letter-spacing: 1px;
     margin-bottom: 16px;
-    color: var(--color-text-light);
 }
 
 .footer ul {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    font-size: 14px;
-    color: rgba(244, 241, 234, 0.85);
+    font-size: var(--font-size-body);
 }
 
-.footer a:hover {
-    color: #FFFFFF;
+.footer ul li a {
+    color: var(--color-text-light);
+}
+
+.footer ul li a:hover {
     text-decoration: underline;
 }
 
 .social-icons {
     display: flex;
-    align-items: center;
     gap: 14px;
     margin-top: 16px;
 }
@@ -307,36 +365,12 @@
     height: 20px;
 }
 
-@media (max-width: 960px) {
-
-    .hero-grid,
-    .filosofia-grid {
-        grid-template-columns: 1fr;
-        gap: 40px;
-    }
-
-    .cards-grid,
-    .info-cards {
-        grid-template-columns: 1fr;
-    }
-
-    .footer-grid {
-        grid-template-columns: 1fr 1fr;
-        gap: 32px;
-    }
-}
-
-@media (max-width: 600px) {
-    .header-content {
-        flex-direction: column;
-        gap: 16px;
-    }
-
-    .nav-list {
-        gap: 20px;
-    }
-
-    .footer-grid {
-        grid-template-columns: 1fr;
-    }
+.footer-bottom {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid rgba(244, 241, 234, 0.2);
+    text-align: center;
+    font-size: 13px;
+    color: var(--color-text-light);
+    opacity: 0.85;
 }
